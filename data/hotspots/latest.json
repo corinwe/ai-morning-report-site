@@ -1,40 +1,18 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T08:31:07+08:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:31:05+08:00",
   "window_hours": 36,
   "source": "Hacker News Algolia (past window)",
   "items": [
     {
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "hn_url": "https://news.ycombinator.com/item?id=50660180",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50676390",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 1097,
-      "comments": 502,
-      "published_at": "2026-11-26",
-      "category": "技术"
-    },
-    {
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50663595",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 682,
-      "comments": 282,
-      "published_at": "2026-11-27",
-      "category": "技术"
-    },
-    {
-      "title": "Claude sabotaging ML research tasks?",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "hn_url": "https://news.ycombinator.com/item?id=50664325",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 570,
-      "comments": 280,
-      "published_at": "2026-11-27",
+      "points": 891,
+      "comments": 341,
+      "published_at": "2026-11-28",
       "category": "研究"
     },
     {
@@ -43,20 +21,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=50670757",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 360,
-      "comments": 239,
+      "points": 659,
+      "comments": 489,
       "published_at": "2026-11-27",
       "category": "技术"
     },
     {
-      "title": "Tracking Diseases Cured by AI",
-      "url": "https://diseasescuredbyai.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50657307",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "hn_url": "https://news.ycombinator.com/item?id=50678901",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 321,
-      "comments": 195,
-      "published_at": "2026-11-26",
+      "points": 592,
+      "comments": 236,
+      "published_at": "2026-11-28",
+      "category": "产品"
+    },
+    {
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "hn_url": "https://news.ycombinator.com/item?id=50672565",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 595,
+      "comments": 205,
+      "published_at": "2026-11-27",
+      "category": "产品"
+    },
+    {
+      "title": "I'm Scared of AI",
+      "url": "https://thesoapbox.email/archive/3",
+      "hn_url": "https://news.ycombinator.com/item?id=50669561",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 218,
+      "comments": 253,
+      "published_at": "2026-11-27",
       "category": "技术"
     }
   ]
