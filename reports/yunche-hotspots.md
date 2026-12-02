@@ -1,23 +1,23 @@
 ## 三、云车热点（AI/数字化科技）
 
-> 来源：Hacker News Algolia (past window) ｜ 抓取：2026-12-01 ｜ 生成：2026-12-01T08:31:06+08:00 ｜ 窗口：过去 36 小时 ｜ 只取技术/产品/工程，排除资本/政策/人物/硬件
+> 来源：Hacker News Algolia (past window) ｜ 抓取：2026-12-02 ｜ 生成：2026-12-02T08:30:36+08:00 ｜ 窗口：过去 36 小时 ｜ 只取技术/产品/工程，排除资本/政策/人物/硬件
 
-### 1. People report Claude sabotages any ML-related projects/tasks（1024p / 348c · 2026-11-30）
-- 来源：[Hacker News](https://news.ycombinator.com/item?id=50698797) ｜ [原文](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)
+### 1. Amazon Ergo: A fast, cost-effective open-weights model（869p / 365c · 2026-12-01）
+- 来源：[Hacker News](https://news.ycombinator.com/item?id=50718402) ｜ [原文](https://www.aboutamazon.com/amazon-ergo)
 - 分类：产品
 
-### 2. Anthropic has made a major breakthrough in theoretical cryptanalysis（639p / 588c · 2026-11-29）
-- 来源：[Hacker News](https://news.ycombinator.com/item?id=50691466) ｜ [原文](https://twitter.com/AndrewCurran_/status/2127127873802911864)
+### 2. Initial Assessment of Anthropic's Findings on Lattice Cryptography（800p / 435c · 2026-11-30）
+- 来源：[Hacker News](https://news.ycombinator.com/item?id=50707834) ｜ [原文](https://cirg.org/statements/1/)
 - 分类：技术
 
-### 3. Cryptanalytic result from Anthropic: paper title leaked（499p / 693c · 2026-11-30）
-- 来源：[Hacker News](https://news.ycombinator.com/item?id=50701252) ｜ [原文](https://twitter.com/justalexoki/status/2127397764250456277)
+### 3. Cryptanalytic result from Anthropic: paper title leaked（556p / 771c · 2026-11-30）
+- 来源：[Hacker News](https://news.ycombinator.com/item?id=50701252) ｜ [原文](https://scottaaronson.blog/?p=10405)
 - 分类：研究
 
-### 4. Google account banned due to Gemini usage?（595p / 373c · 2026-11-29）
-- 来源：[Hacker News](https://news.ycombinator.com/item?id=50687973) ｜ [原文](https://twitter.com/complex_maths/status/2126864616538165581)
-- 分类：产品
+### 4. Advent of Code 2026（743p / 4c · 2026-12-01）
+- 来源：[Hacker News](https://news.ycombinator.com/item?id=50714945) ｜ [原文](https://adventofcode.com/2026)
+- 分类：技术
 
-### 5. Claude and I found a dwarf planet candidate（519p / 192c · 2026-11-29）
-- 来源：[Hacker News](https://news.ycombinator.com/item?id=50693649) ｜ [原文](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-- 分类：产品
+### 5. CrowdGPT – A Collaboratively Trained AI（586p / 236c · 2026-11-30）
+- 来源：[Hacker News](https://news.ycombinator.com/item?id=50705136) ｜ [原文](https://www.crowdgpt.net/)
+- 分类：技术

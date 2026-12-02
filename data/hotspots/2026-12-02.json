@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T08:30:36+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hn_url": "https://news.ycombinator.com/item?id=50718402",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 869,
+      "comments": 365,
+      "published_at": "2026-12-01",
+      "category": "产品"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "hn_url": "https://news.ycombinator.com/item?id=50707834",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 800,
+      "comments": 435,
+      "published_at": "2026-11-30",
+      "category": "技术"
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "hn_url": "https://news.ycombinator.com/item?id=50701252",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 556,
+      "comments": 771,
+      "published_at": "2026-11-30",
+      "category": "研究"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "hn_url": "https://news.ycombinator.com/item?id=50714945",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 743,
+      "comments": 4,
+      "published_at": "2026-12-01",
+      "category": "技术"
+    },
+    {
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "hn_url": "https://news.ycombinator.com/item?id=50705136",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 586,
+      "comments": 236,
+      "published_at": "2026-11-30",
+      "category": "技术"
+    }
+  ]
+}
