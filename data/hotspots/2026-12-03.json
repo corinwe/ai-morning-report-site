@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T08:31:17+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hn_url": "https://news.ycombinator.com/item?id=50718402",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1775,
+      "comments": 689,
+      "published_at": "2026-12-01",
+      "category": "产品"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "hn_url": "https://news.ycombinator.com/item?id=50714945",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 761,
+      "comments": 7,
+      "published_at": "2026-12-01",
+      "category": "技术"
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "hn_url": "https://news.ycombinator.com/item?id=50729515",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 466,
+      "comments": 678,
+      "published_at": "2026-12-02",
+      "category": "技术"
+    },
+    {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "hn_url": "https://news.ycombinator.com/item?id=50716345",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 499,
+      "comments": 364,
+      "published_at": "2026-12-01",
+      "category": "技术"
+    },
+    {
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "hn_url": "https://news.ycombinator.com/item?id=50726701",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 562,
+      "comments": 112,
+      "published_at": "2026-12-02",
+      "category": "产品"
+    }
+  ]
+}
