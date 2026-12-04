@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T08:30:53+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50736464",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 983,
+      "comments": 224,
+      "published_at": "2026-12-02",
+      "category": "技术"
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "hn_url": "https://news.ycombinator.com/item?id=50735572",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 851,
+      "comments": 554,
+      "published_at": "2026-12-02",
+      "category": "产品"
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "hn_url": "https://news.ycombinator.com/item?id=50749376",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 779,
+      "comments": 188,
+      "published_at": "2026-12-03",
+      "category": "产品"
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "hn_url": "https://news.ycombinator.com/item?id=50729515",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 492,
+      "comments": 717,
+      "published_at": "2026-12-02",
+      "category": "技术"
+    },
+    {
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org",
+      "hn_url": "https://news.ycombinator.com/item?id=50742477",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 533,
+      "comments": 410,
+      "published_at": "2026-12-03",
+      "category": "技术"
+    }
+  ]
+}
