@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T08:31:14+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "hn_url": "https://news.ycombinator.com/item?id=50797510",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 679,
+      "comments": 372,
+      "published_at": "2026-12-07",
+      "category": "工程"
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "hn_url": "https://news.ycombinator.com/item?id=50809071",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 620,
+      "comments": 462,
+      "published_at": "2026-12-08",
+      "category": "产品"
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "hn_url": "https://news.ycombinator.com/item?id=50812001",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 539,
+      "comments": 281,
+      "published_at": "2026-12-08",
+      "category": "技术"
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "hn_url": "https://news.ycombinator.com/item?id=50796504",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 477,
+      "comments": 430,
+      "published_at": "2026-12-07",
+      "category": "技术"
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "hn_url": "https://news.ycombinator.com/item?id=50810899",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 281,
+      "comments": 108,
+      "published_at": "2026-12-08",
+      "category": "技术"
+    }
+  ]
+}
