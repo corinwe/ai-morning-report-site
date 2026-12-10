@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T08:30:35+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "hn_url": "https://news.ycombinator.com/item?id=50809071",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1078,
+      "comments": 665,
+      "published_at": "2026-12-08",
+      "category": "产品"
+    },
+    {
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "hn_url": "https://news.ycombinator.com/item?id=50822944",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 710,
+      "comments": 675,
+      "published_at": "2026-12-09",
+      "category": "技术"
+    },
+    {
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "hn_url": "https://news.ycombinator.com/item?id=50812260",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 491,
+      "comments": 1252,
+      "published_at": "2026-12-08",
+      "category": "技术"
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "hn_url": "https://news.ycombinator.com/item?id=50812001",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 587,
+      "comments": 343,
+      "published_at": "2026-12-08",
+      "category": "技术"
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "hn_url": "https://news.ycombinator.com/item?id=50810899",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 609,
+      "comments": 196,
+      "published_at": "2026-12-08",
+      "category": "技术"
+    }
+  ]
+}
