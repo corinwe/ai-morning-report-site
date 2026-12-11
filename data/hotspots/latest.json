@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T08:30:35+08:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T08:30:54+08:00",
   "window_hours": 36,
   "source": "Hacker News Algolia (past window)",
   "items": [
-    {
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "hn_url": "https://news.ycombinator.com/item?id=50809071",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 1078,
-      "comments": 665,
-      "published_at": "2026-12-08",
-      "category": "产品"
-    },
     {
       "title": "Why are we taking AI executives seriously?",
       "url": "https://news.ycombinator.com/item?id=50822944",
       "hn_url": "https://news.ycombinator.com/item?id=50822944",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 710,
-      "comments": 675,
+      "points": 839,
+      "comments": 778,
       "published_at": "2026-12-09",
       "category": "技术"
     },
     {
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "hn_url": "https://news.ycombinator.com/item?id=50812260",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "hn_url": "https://news.ycombinator.com/item?id=50823377",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 491,
-      "comments": 1252,
-      "published_at": "2026-12-08",
+      "points": 596,
+      "comments": 197,
+      "published_at": "2026-12-09",
+      "category": "产品"
+    },
+    {
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50833479",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 421,
+      "comments": 330,
+      "published_at": "2026-12-10",
       "category": "技术"
     },
     {
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-      "hn_url": "https://news.ycombinator.com/item?id=50812001",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "hn_url": "https://news.ycombinator.com/item?id=50826435",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 587,
-      "comments": 343,
-      "published_at": "2026-12-08",
-      "category": "技术"
+      "points": 451,
+      "comments": 154,
+      "published_at": "2026-12-09",
+      "category": "产品"
     },
     {
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "hn_url": "https://news.ycombinator.com/item?id=50810899",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "hn_url": "https://news.ycombinator.com/item?id=50841026",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 609,
-      "comments": 196,
-      "published_at": "2026-12-08",
-      "category": "技术"
+      "points": 396,
+      "comments": 224,
+      "published_at": "2026-12-10",
+      "category": "产品"
     }
   ]
 }
