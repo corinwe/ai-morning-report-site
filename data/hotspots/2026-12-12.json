@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T08:30:50+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50848787",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1087,
+      "comments": 191,
+      "published_at": "2026-12-11",
+      "category": "技术"
+    },
+    {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "hn_url": "https://news.ycombinator.com/item?id=50847856",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 923,
+      "comments": 478,
+      "published_at": "2026-12-11",
+      "category": "产品"
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "hn_url": "https://news.ycombinator.com/item?id=50850418",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 857,
+      "comments": 174,
+      "published_at": "2026-12-11",
+      "category": "产品"
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "hn_url": "https://news.ycombinator.com/item?id=50843712",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 769,
+      "comments": 402,
+      "published_at": "2026-12-10",
+      "category": "技术"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "hn_url": "https://news.ycombinator.com/item?id=50841026",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 580,
+      "comments": 294,
+      "published_at": "2026-12-10",
+      "category": "产品"
+    }
+  ]
+}
