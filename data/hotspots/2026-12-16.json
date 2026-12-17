@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T08:31:38+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "hn_url": "https://news.ycombinator.com/item?id=50899404",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 899,
+      "comments": 425,
+      "published_at": "2026-12-15",
+      "category": "产品"
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "hn_url": "https://news.ycombinator.com/item?id=50890747",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 669,
+      "comments": 749,
+      "published_at": "2026-12-14",
+      "category": "技术"
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "hn_url": "https://news.ycombinator.com/item?id=50893169",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 623,
+      "comments": 311,
+      "published_at": "2026-12-14",
+      "category": "产品"
+    },
+    {
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "hn_url": "https://news.ycombinator.com/item?id=50894420",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 325,
+      "comments": 542,
+      "published_at": "2026-12-14",
+      "category": "研究"
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "hn_url": "https://news.ycombinator.com/item?id=50905666",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 305,
+      "comments": 99,
+      "published_at": "2026-12-15",
+      "category": "技术"
+    }
+  ]
+}

@@ -1,63 +1,63 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T08:30:29+08:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T08:31:23+08:00",
   "window_hours": 36,
   "source": "Hacker News Algolia (past window)",
   "items": [
     {
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "hn_url": "https://news.ycombinator.com/item?id=50883914",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "hn_url": "https://news.ycombinator.com/item?id=50921547",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 566,
-      "comments": 786,
-      "published_at": "2026-12-14",
+      "points": 626,
+      "comments": 298,
+      "published_at": "2026-12-16",
+      "category": "产品"
+    },
+    {
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=50911482",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 607,
+      "comments": 179,
+      "published_at": "2026-12-15",
+      "category": "产品"
+    },
+    {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "hn_url": "https://news.ycombinator.com/item?id=50917761",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 559,
+      "comments": 336,
+      "published_at": "2026-12-16",
       "category": "技术"
     },
     {
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "hn_url": "https://news.ycombinator.com/item?id=50890747",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "hn_url": "https://news.ycombinator.com/item?id=50921426",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 553,
+      "comments": 222,
+      "published_at": "2026-12-16",
+      "category": "技术"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "hn_url": "https://news.ycombinator.com/item?id=50914441",
       "source": "Hacker News",
       "source_type": "community",
       "points": 500,
-      "comments": 629,
-      "published_at": "2026-12-14",
-      "category": "技术"
-    },
-    {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "hn_url": "https://news.ycombinator.com/item?id=50879862",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 438,
-      "comments": 289,
-      "published_at": "2026-12-13",
-      "category": "技术"
-    },
-    {
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "hn_url": "https://news.ycombinator.com/item?id=50893169",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 378,
-      "comments": 201,
-      "published_at": "2026-12-14",
-      "category": "产品"
-    },
-    {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "hn_url": "https://news.ycombinator.com/item?id=50876782",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 321,
-      "comments": 45,
-      "published_at": "2026-12-13",
-      "category": "产品"
+      "comments": 288,
+      "published_at": "2026-12-16",
+      "category": "工程"
     }
   ]
 }
