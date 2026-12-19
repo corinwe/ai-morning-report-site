@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T08:30:24+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "hn_url": "https://news.ycombinator.com/item?id=50938868",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 663,
+      "comments": 401,
+      "published_at": "2026-12-17",
+      "category": "产品"
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "hn_url": "https://news.ycombinator.com/item?id=50953587",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 589,
+      "comments": 475,
+      "published_at": "2026-12-18",
+      "category": "产品"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "hn_url": "https://news.ycombinator.com/item?id=50953345",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 555,
+      "comments": 349,
+      "published_at": "2026-12-18",
+      "category": "技术"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "hn_url": "https://news.ycombinator.com/item?id=50948647",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 466,
+      "comments": 171,
+      "published_at": "2026-12-18",
+      "category": "研究"
+    },
+    {
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "hn_url": "https://news.ycombinator.com/item?id=50938539",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 456,
+      "comments": 198,
+      "published_at": "2026-12-17",
+      "category": "产品"
+    }
+  ]
+}
