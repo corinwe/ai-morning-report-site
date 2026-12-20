@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:30:34+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1918,
+      "comments": 686,
+      "published_at": "2026-12-19",
+      "category": "技术"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "hn_url": "https://news.ycombinator.com/item?id=50966598",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1627,
+      "comments": 400,
+      "published_at": "2026-12-19",
+      "category": "产品"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "hn_url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 989,
+      "comments": 343,
+      "published_at": "2026-12-19",
+      "category": "技术"
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "hn_url": "https://news.ycombinator.com/item?id=50953587",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 810,
+      "comments": 659,
+      "published_at": "2026-12-18",
+      "category": "产品"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "hn_url": "https://news.ycombinator.com/item?id=50960304",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 752,
+      "comments": 765,
+      "published_at": "2026-12-19",
+      "category": "研究"
+    }
+  ]
+}

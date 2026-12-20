@@ -1,19 +1,41 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T08:30:24+08:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:30:34+08:00",
   "window_hours": 36,
   "source": "Hacker News Algolia (past window)",
   "items": [
     {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "hn_url": "https://news.ycombinator.com/item?id=50938868",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 663,
-      "comments": 401,
-      "published_at": "2026-12-17",
+      "points": 1918,
+      "comments": 686,
+      "published_at": "2026-12-19",
+      "category": "技术"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "hn_url": "https://news.ycombinator.com/item?id=50966598",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1627,
+      "comments": 400,
+      "published_at": "2026-12-19",
       "category": "产品"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "hn_url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 989,
+      "comments": 343,
+      "published_at": "2026-12-19",
+      "category": "技术"
     },
     {
       "title": "Gemini Helium",
@@ -21,43 +43,21 @@
       "hn_url": "https://news.ycombinator.com/item?id=50953587",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 589,
-      "comments": 475,
+      "points": 810,
+      "comments": 659,
       "published_at": "2026-12-18",
       "category": "产品"
     },
     {
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "hn_url": "https://news.ycombinator.com/item?id=50953345",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "hn_url": "https://news.ycombinator.com/item?id=50960304",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 555,
-      "comments": 349,
-      "published_at": "2026-12-18",
-      "category": "技术"
-    },
-    {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "hn_url": "https://news.ycombinator.com/item?id=50948647",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 466,
-      "comments": 171,
-      "published_at": "2026-12-18",
+      "points": 752,
+      "comments": 765,
+      "published_at": "2026-12-19",
       "category": "研究"
-    },
-    {
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "hn_url": "https://news.ycombinator.com/item?id=50938539",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 456,
-      "comments": 198,
-      "published_at": "2026-12-17",
-      "category": "产品"
     }
   ]
 }
