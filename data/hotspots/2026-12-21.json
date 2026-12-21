@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T08:30:50+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 2850,
+      "comments": 938,
+      "published_at": "2026-12-19",
+      "category": "技术"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "hn_url": "https://news.ycombinator.com/item?id=50966598",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 2078,
+      "comments": 503,
+      "published_at": "2026-12-19",
+      "category": "产品"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "hn_url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1822,
+      "comments": 541,
+      "published_at": "2026-12-19",
+      "category": "技术"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "hn_url": "https://news.ycombinator.com/item?id=50976255",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1371,
+      "comments": 586,
+      "published_at": "2026-12-20",
+      "category": "技术"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50971112",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 958,
+      "comments": 430,
+      "published_at": "2026-12-19",
+      "category": "产品"
+    }
+  ]
+}

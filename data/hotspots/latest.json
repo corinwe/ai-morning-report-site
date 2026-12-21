@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T08:30:34+08:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T08:30:50+08:00",
   "window_hours": 36,
   "source": "Hacker News Algolia (past window)",
   "items": [
@@ -10,8 +10,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50965083",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 1918,
-      "comments": 686,
+      "points": 2850,
+      "comments": 938,
       "published_at": "2026-12-19",
       "category": "技术"
     },
@@ -21,8 +21,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50966598",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 1627,
-      "comments": 400,
+      "points": 2078,
+      "comments": 503,
       "published_at": "2026-12-19",
       "category": "产品"
     },
@@ -32,32 +32,32 @@
       "hn_url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 989,
-      "comments": 343,
+      "points": 1822,
+      "comments": 541,
       "published_at": "2026-12-19",
       "category": "技术"
     },
     {
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "hn_url": "https://news.ycombinator.com/item?id=50953587",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "hn_url": "https://news.ycombinator.com/item?id=50976255",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 810,
-      "comments": 659,
-      "published_at": "2026-12-18",
-      "category": "产品"
+      "points": 1371,
+      "comments": 586,
+      "published_at": "2026-12-20",
+      "category": "技术"
     },
     {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "hn_url": "https://news.ycombinator.com/item?id=50960304",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50971112",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 752,
-      "comments": 765,
+      "points": 958,
+      "comments": 430,
       "published_at": "2026-12-19",
-      "category": "研究"
+      "category": "产品"
     }
   ]
 }
