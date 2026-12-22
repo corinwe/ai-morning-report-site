@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T08:31:14+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "hn_url": "https://news.ycombinator.com/item?id=50983207",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1703,
+      "comments": 894,
+      "published_at": "2026-12-20",
+      "category": "技术"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "hn_url": "https://news.ycombinator.com/item?id=50976255",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1630,
+      "comments": 652,
+      "published_at": "2026-12-20",
+      "category": "技术"
+    },
+    {
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "hn_url": "https://news.ycombinator.com/item?id=50991352",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 858,
+      "comments": 448,
+      "published_at": "2026-12-21",
+      "category": "技术"
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "hn_url": "https://news.ycombinator.com/item?id=50980867",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 844,
+      "comments": 238,
+      "published_at": "2026-12-20",
+      "category": "产品"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "hn_url": "https://news.ycombinator.com/item?id=50982847",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 561,
+      "comments": 602,
+      "published_at": "2026-12-20",
+      "category": "产品"
+    }
+  ]
+}
