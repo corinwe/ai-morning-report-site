@@ -1,23 +1,23 @@
 ## 三、云车热点（AI/数字化科技）
 
-> 来源：Hacker News Algolia (past window) ｜ 抓取：2026-12-22 ｜ 生成：2026-12-22T08:31:14+08:00 ｜ 窗口：过去 36 小时 ｜ 只取技术/产品/工程，排除资本/政策/人物/硬件
+> 来源：Hacker News Algolia (past window) ｜ 抓取：2026-12-23 ｜ 生成：2026-12-23T08:30:57+08:00 ｜ 窗口：过去 36 小时 ｜ 只取技术/产品/工程，排除资本/政策/人物/硬件
 
-### 1. Goodbye, Anthropic（1703p / 894c · 2026-12-20）
-- 来源：[Hacker News](https://news.ycombinator.com/item?id=50983207) ｜ [原文](https://verne.sh/goodbye-anthropic/)
-- 分类：技术
-
-### 2. Block Anthropic traffic from your websites（1630p / 652c · 2026-12-20）
-- 来源：[Hacker News](https://news.ycombinator.com/item?id=50976255) ｜ [原文](https://github.com/LEXUGE/robotic)
-- 分类：技术
-
-### 3. I hope Anthropic don’t bring an end to our luck（858p / 448c · 2026-12-21）
-- 来源：[Hacker News](https://news.ycombinator.com/item?id=50991352) ｜ [原文](https://simmsreeve.com/blog/lucky/)
-- 分类：技术
-
-### 4. I got a live feed of everyone's Gemini chat titles（844p / 238c · 2026-12-20）
-- 来源：[Hacker News](https://news.ycombinator.com/item?id=50980867) ｜ [原文](https://paul.koeck.dev/writeups/gemini-chat-titles)
+### 1. Claude won't finish an XSS audit on my own website without “Defense Access”（1673p / 508c · 2026-12-22）
+- 来源：[Hacker News](https://news.ycombinator.com/item?id=51002442) ｜ [原文](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 - 分类：产品
 
-### 5. Unexpected goal drift during use of an internal model（561p / 602c · 2026-12-20）
-- 来源：[Hacker News](https://news.ycombinator.com/item?id=50982847) ｜ [原文](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
+### 2. Ask HN: Where did you move to from Claude Code（1256p / 520c · 2026-12-22）
+- 来源：[Hacker News](https://news.ycombinator.com/item?id=51002896) ｜ [原文](https://news.ycombinator.com/item?id=51002896)
 - 分类：产品
+
+### 3. Ask HN: Any way we could have an additional, non-AI frontpage?（1243p / 550c · 2026-12-22）
+- 来源：[Hacker News](https://news.ycombinator.com/item?id=51004044) ｜ [原文](https://news.ycombinator.com/item?id=51004044)
+- 分类：技术
+
+### 4. I'm canceling my Anthropic Max subscription（1251p / 348c · 2026-12-22）
+- 来源：[Hacker News](https://news.ycombinator.com/item?id=51002983) ｜ [原文](https://news.ycombinator.com/item?id=51002983)
+- 分类：技术
+
+### 5. Mistral Discovery: Frontier AI in the hands of scientists（1258p / 256c · 2026-12-22）
+- 来源：[Hacker News](https://news.ycombinator.com/item?id=51008586) ｜ [原文](https://mistral.ai/news/mistral-discovery/)
+- 分类：技术
