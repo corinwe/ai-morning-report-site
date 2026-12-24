@@ -1,52 +1,19 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T08:30:57+08:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T08:30:42+08:00",
   "window_hours": 36,
   "source": "Hacker News Algolia (past window)",
   "items": [
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "hn_url": "https://news.ycombinator.com/item?id=51002442",
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "hn_url": "https://news.ycombinator.com/item?id=51019938",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 1673,
-      "comments": 508,
-      "published_at": "2026-12-22",
+      "points": 1577,
+      "comments": 707,
+      "published_at": "2026-12-23",
       "category": "产品"
-    },
-    {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "hn_url": "https://news.ycombinator.com/item?id=51002896",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 1256,
-      "comments": 520,
-      "published_at": "2026-12-22",
-      "category": "产品"
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "hn_url": "https://news.ycombinator.com/item?id=51004044",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 1243,
-      "comments": 550,
-      "published_at": "2026-12-22",
-      "category": "技术"
-    },
-    {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "hn_url": "https://news.ycombinator.com/item?id=51002983",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 1251,
-      "comments": 348,
-      "published_at": "2026-12-22",
-      "category": "技术"
     },
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -54,10 +21,43 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008586",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 1258,
-      "comments": 256,
+      "points": 1562,
+      "comments": 328,
       "published_at": "2026-12-22",
       "category": "技术"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "hn_url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 810,
+      "comments": 106,
+      "published_at": "2026-12-23",
+      "category": "技术"
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "hn_url": "https://news.ycombinator.com/item?id=51009951",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 661,
+      "comments": 278,
+      "published_at": "2026-12-22",
+      "category": "产品"
+    },
+    {
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "hn_url": "https://news.ycombinator.com/item?id=51010756",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 527,
+      "comments": 532,
+      "published_at": "2026-12-22",
+      "category": "产品"
     }
   ]
 }
