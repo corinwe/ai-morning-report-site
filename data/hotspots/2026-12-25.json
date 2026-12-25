@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T08:31:01+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "hn_url": "https://news.ycombinator.com/item?id=51027595",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 901,
+      "comments": 329,
+      "published_at": "2026-12-23",
+      "category": "技术"
+    },
+    {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=51033885",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 704,
+      "comments": 324,
+      "published_at": "2026-12-24",
+      "category": "技术"
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "hn_url": "https://news.ycombinator.com/item?id=51030873",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 639,
+      "comments": 283,
+      "published_at": "2026-12-23",
+      "category": "产品"
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51022703",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 593,
+      "comments": 187,
+      "published_at": "2026-12-23",
+      "category": "产品"
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "hn_url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 560,
+      "comments": 229,
+      "published_at": "2026-12-23",
+      "category": "产品"
+    }
+  ]
+}
