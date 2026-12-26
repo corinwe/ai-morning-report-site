@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T08:31:00+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "hn_url": "https://news.ycombinator.com/item?id=51042083",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 515,
+      "comments": 231,
+      "published_at": "2026-12-24",
+      "category": "技术"
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "hn_url": "https://news.ycombinator.com/item?id=51036911",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 353,
+      "comments": 222,
+      "published_at": "2026-12-24",
+      "category": "技术"
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "hn_url": "https://news.ycombinator.com/item?id=51050669",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 272,
+      "comments": 106,
+      "published_at": "2026-12-25",
+      "category": "技术"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "hn_url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 244,
+      "comments": 164,
+      "published_at": "2026-12-25",
+      "category": "产品"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "hn_url": "https://news.ycombinator.com/item?id=51053188",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 169,
+      "comments": 106,
+      "published_at": "2026-12-25",
+      "category": "技术"
+    }
+  ]
+}
