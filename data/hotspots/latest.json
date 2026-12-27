@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T08:31:00+08:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T08:30:39+08:00",
   "window_hours": 36,
   "source": "Hacker News Algolia (past window)",
   "items": [
     {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "hn_url": "https://news.ycombinator.com/item?id=51042083",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "hn_url": "https://news.ycombinator.com/item?id=51062875",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 515,
-      "comments": 231,
-      "published_at": "2026-12-24",
-      "category": "技术"
+      "points": 735,
+      "comments": 309,
+      "published_at": "2026-12-26",
+      "category": "产品"
     },
     {
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "hn_url": "https://news.ycombinator.com/item?id=51036911",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "hn_url": "https://news.ycombinator.com/item?id=51053188",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 353,
-      "comments": 222,
-      "published_at": "2026-12-24",
+      "points": 463,
+      "comments": 289,
+      "published_at": "2026-12-25",
       "category": "技术"
     },
     {
@@ -32,8 +32,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050669",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 272,
-      "comments": 106,
+      "points": 425,
+      "comments": 143,
       "published_at": "2026-12-25",
       "category": "技术"
     },
@@ -43,20 +43,20 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050528",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 244,
-      "comments": 164,
+      "points": 348,
+      "comments": 239,
       "published_at": "2026-12-25",
       "category": "产品"
     },
     {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "hn_url": "https://news.ycombinator.com/item?id=51053188",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "hn_url": "https://news.ycombinator.com/item?id=51063238",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 169,
-      "comments": 106,
-      "published_at": "2026-12-25",
+      "points": 266,
+      "comments": 262,
+      "published_at": "2026-12-26",
       "category": "技术"
     }
   ]
