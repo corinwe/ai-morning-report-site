@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T08:31:00+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "hn_url": "https://news.ycombinator.com/item?id=51062875",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1170,
+      "comments": 463,
+      "published_at": "2026-12-26",
+      "category": "产品"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "hn_url": "https://news.ycombinator.com/item?id=51072023",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 499,
+      "comments": 248,
+      "published_at": "2026-12-27",
+      "category": "技术"
+    },
+    {
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "hn_url": "https://news.ycombinator.com/item?id=51063238",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 347,
+      "comments": 322,
+      "published_at": "2026-12-26",
+      "category": "技术"
+    },
+    {
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "hn_url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 215,
+      "comments": 348,
+      "published_at": "2026-12-26",
+      "category": "技术"
+    },
+    {
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "hn_url": "https://news.ycombinator.com/item?id=51062008",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 275,
+      "comments": 147,
+      "published_at": "2026-12-26",
+      "category": "产品"
+    }
+  ]
+}
