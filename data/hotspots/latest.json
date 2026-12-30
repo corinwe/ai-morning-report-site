@@ -1,28 +1,17 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T08:30:53+08:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T08:30:45+08:00",
   "window_hours": 36,
   "source": "Hacker News Algolia (past window)",
   "items": [
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "hn_url": "https://news.ycombinator.com/item?id=51080837",
-      "source": "Hacker News",
-      "source_type": "community",
-      "points": 2858,
-      "comments": 754,
-      "published_at": "2026-12-28",
-      "category": "产品"
-    },
     {
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "hn_url": "https://news.ycombinator.com/item?id=51086611",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 1771,
-      "comments": 522,
+      "points": 2042,
+      "comments": 591,
       "published_at": "2026-12-28",
       "category": "研究"
     },
@@ -32,31 +21,42 @@
       "hn_url": "https://news.ycombinator.com/item?id=51093837",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 996,
-      "comments": 213,
+      "points": 2022,
+      "comments": 517,
       "published_at": "2026-12-28",
       "category": "产品"
     },
     {
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "hn_url": "https://news.ycombinator.com/item?id=51079241",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "hn_url": "https://news.ycombinator.com/item?id=51097445",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 588,
-      "comments": 422,
-      "published_at": "2026-12-27",
+      "points": 1085,
+      "comments": 756,
+      "published_at": "2026-12-29",
       "category": "产品"
     },
     {
-      "title": "Check if Claude's trojan ran on your device",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "hn_url": "https://news.ycombinator.com/item?id=51093851",
       "source": "Hacker News",
       "source_type": "community",
-      "points": 568,
-      "comments": 175,
+      "points": 1126,
+      "comments": 383,
       "published_at": "2026-12-28",
+      "category": "产品"
+    },
+    {
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "hn_url": "https://news.ycombinator.com/item?id=51104148",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 889,
+      "comments": 397,
+      "published_at": "2026-12-29",
       "category": "产品"
     }
   ]
