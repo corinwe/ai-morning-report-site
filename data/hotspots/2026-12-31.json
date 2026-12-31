@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:31:26+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "hn_url": "https://news.ycombinator.com/item?id=51114459",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1360,
+      "comments": 576,
+      "published_at": "2026-12-30",
+      "category": "产品"
+    },
+    {
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "hn_url": "https://news.ycombinator.com/item?id=51104148",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1019,
+      "comments": 443,
+      "published_at": "2026-12-29",
+      "category": "产品"
+    },
+    {
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "hn_url": "https://news.ycombinator.com/item?id=51107845",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 775,
+      "comments": 362,
+      "published_at": "2026-12-29",
+      "category": "技术"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "hn_url": "https://news.ycombinator.com/item?id=51105330",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 595,
+      "comments": 158,
+      "published_at": "2026-12-29",
+      "category": "产品"
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51121955",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 430,
+      "comments": 366,
+      "published_at": "2026-12-30",
+      "category": "技术"
+    }
+  ]
+}
