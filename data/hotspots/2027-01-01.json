@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:31:08+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "hn_url": "https://news.ycombinator.com/item?id=51133672",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1280,
+      "comments": 456,
+      "published_at": "2026-12-31",
+      "category": "产品"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "hn_url": "https://news.ycombinator.com/item?id=51120843",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 698,
+      "comments": 187,
+      "published_at": "2026-12-30",
+      "category": "产品"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "hn_url": "https://news.ycombinator.com/item?id=51134890",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 594,
+      "comments": 531,
+      "published_at": "2026-12-31",
+      "category": "产品"
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51121955",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 559,
+      "comments": 442,
+      "published_at": "2026-12-30",
+      "category": "技术"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "hn_url": "https://news.ycombinator.com/item?id=51127182",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 598,
+      "comments": 160,
+      "published_at": "2026-12-31",
+      "category": "技术"
+    }
+  ]
+}
