@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T08:30:38+08:00",
+  "window_hours": 36,
+  "source": "Hacker News Algolia (past window)",
+  "items": [
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "hn_url": "https://news.ycombinator.com/item?id=51133672",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1478,
+      "comments": 737,
+      "published_at": "2026-12-31",
+      "category": "产品"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "hn_url": "https://news.ycombinator.com/item?id=51136885",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 1074,
+      "comments": 263,
+      "published_at": "2026-12-31",
+      "category": "产品"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "hn_url": "https://news.ycombinator.com/item?id=51134890",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 964,
+      "comments": 619,
+      "published_at": "2026-12-31",
+      "category": "产品"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "hn_url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 534,
+      "comments": 346,
+      "published_at": "2026-12-31",
+      "category": "产品"
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "hn_url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "Hacker News",
+      "source_type": "community",
+      "points": 385,
+      "comments": 812,
+      "published_at": "2027-01-01",
+      "category": "工程"
+    }
+  ]
+}
